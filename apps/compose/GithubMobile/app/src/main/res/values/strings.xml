@@ -1,3 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">GitHubMobile</string>
+
+    <!-- Errors -->
+    <string name="error_network">Network unavailable. Please check your connection.</string>
+    <string name="error_unknown">Something went wrong.</string>
+
+    <!-- Search screen -->
+    <string name="search_hint">Search GitHub</string>
+    <string name="search_back">Back</string>
+    <string name="search_clear">Clear</string>
+    <string name="search_refresh">Refresh</string>
+    <string name="search_empty_title">Find your stuff.</string>
+    <string name="search_empty_message">Search all of GitHub for People, Repositories, Organizations, Issues, and Pull Requests.</string>
+    <string name="search_recent_title">Recent searches</string>
+    <string name="search_recent_clear">Clear</string>
+    <string name="search_recent_remove">Remove</string>
+
+    <!-- Search section (combined results preview) -->
+    <string name="search_retry">Retry</string>
+    <string name="search_see_more">See %1$s more %2$s</string>
+
+    <!-- Category results screen -->
+    <string name="category_no_results_title">No results found</string>
+    <string name="category_no_results_message">We could\'t find anything for “%1$s”. Try different keywords.</string>
+    <string name="category_error_title">Something went wrong</string>
+    <string name="category_no_more_results">No more results</string>
+    <string name="category_sort">Sort: %1$s</string>
+
+    <!-- Content descriptions -->
+    <string name="a11y_avatar">Avatar</string>
+    <string name="a11y_owner_avatar">Repository owner avatar</string>
 </resources>

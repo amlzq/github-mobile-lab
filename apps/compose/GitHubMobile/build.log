@@ -1,0 +1,66 @@
+ GitHubMobile % ./gradlew :app:compileDebugKotlin :app:hiltJavaCompileDebug --rerun-tasks --console=plain
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:generateDebugBuildConfig
+> Task :app:generateDebugResValues
+> Task :app:mapDebugSourceSetPaths
+> Task :app:generateDebugResources
+> Task :app:checkDebugAarMetadata
+> Task :app:packageDebugResources
+> Task :app:createDebugCompatibleScreenManifests
+> Task :app:extractDeepLinksDebug
+> Task :app:parseDebugLocalResources
+> Task :app:mergeDebugResources
+> Task :app:processDebugMainManifest
+> Task :app:processDebugManifest
+> Task :app:processDebugManifestForPackage
+> Task :app:javaPreCompileDebug
+> Task :app:processDebugResources
+> Task :app:kspDebugKotlin
+> Task :app:compileDebugKotlin
+> Task :app:compileDebugJavaWithJavac
+> Task :app:hiltAggregateDepsDebug
+
+> Task :app:hiltJavaCompileDebug FAILED
+/～/Documents/github-mobile-lab/apps/compose/GitHubMobile/app/build/generated/hilt/component_sources/debug/dev/zeaon/githubmobile/GithubMobileApplication_HiltComponents.java:187: error: cannot find symbol
+  public abstract static class ActivityC implements MainActivity_GeneratedInjector,
+                                                    ^
+  symbol:   class MainActivity_GeneratedInjector
+  location: class GithubMobileApplication_HiltComponents
+error: ComponentProcessingStep was unable to process 'dev.zeaon.githubmobile.GithubMobileApplication_HiltComponents.ActivityC' because 'MainActivity_GeneratedInjector' could not be resolved.
+
+  Dependency trace:
+      => element (CLASS): dev.zeaon.githubmobile.GithubMobileApplication_HiltComponents.ActivityC
+      => type (ERROR interface): MainActivity_GeneratedInjector
+
+  If type 'MainActivity_GeneratedInjector' is a generated type, check above for compilation errors that may have prevented the type from being generated. Otherwise, ensure that type 'MainActivity_GeneratedInjector' is on your classpath.
+2 errors
+[Incubating] Problems report is available at: file:///～/Documents/github-mobile-lab/apps/compose/GitHubMobile/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:hiltJavaCompileDebug'.
+> Compilation failed; see the compiler output below.
+  error: ComponentProcessingStep was unable to process 'dev.zeaon.githubmobile.GithubMobileApplication_HiltComponents.ActivityC' because 'MainActivity_GeneratedInjector' could not be resolved.
+
+    Dependency trace:
+        => element (CLASS): dev.zeaon.githubmobile.GithubMobileApplication_HiltComponents.ActivityC
+        => type (ERROR interface): MainActivity_GeneratedInjector
+
+    If type 'MainActivity_GeneratedInjector' is a generated type, check above for compilation errors that may have prevented the type from being generated. Otherwise, ensure that type 'MainActivity_GeneratedInjector' is on your classpath.
+  /～/Documents/github-mobile-lab/apps/compose/GitHubMobile/app/build/generated/hilt/component_sources/debug/dev/zeaon/githubmobile/GithubMobileApplication_HiltComponents.java:187: error: cannot find symbol
+    public abstract static class ActivityC implements MainActivity_GeneratedInjector,
+                                                      ^
+    symbol:   class MainActivity_GeneratedInjector
+    location: class GithubMobileApplication_HiltComponents
+  2 errors
+
+* Try:
+> Check your code and dependencies to fix the compilation error(s)
+> Run with --scan to get full insights.
+
+BUILD FAILED in 14s
+20 actionable tasks: 20 executed
+
