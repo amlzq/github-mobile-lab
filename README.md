@@ -11,7 +11,7 @@ React Native
 
 | Feature | Flutter | Compose | SwiftUI | RN |
 |---------|---------|---------|---------|----|
-| App Shell | 🚧 | ⬜ | ⬜ | ⬜ |
+| App Shell | 🚧 | 🚧 | ⬜ | ⬜ |
 | Home | 🚧 | ⬜ | ⬜ | ⬜ |
 | Search | 🚧 | 🚧 | ⬜ | ⬜ |
 | Repository Detail | ⬜ | ⬜ | ⬜ | ⬜ |
