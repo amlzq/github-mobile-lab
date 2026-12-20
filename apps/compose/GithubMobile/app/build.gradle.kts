@@ -10,7 +10,7 @@ plugins {
 // GitHub token used for authenticated API calls (code search, rate limits).
 // Provide it via `-PGITHUB_TOKEN=...` or ~/.gradle/gradle.properties; empty
 // means anonymous access.
-val githubToken: String = (project.findProperty("GITHUB_TOKEN") as String?) ?: ""
+val githubToken: String = System.getenv("GITHUB_MOBILE_LAB_PAT") ?: ""
 
 android {
     namespace = "dev.zeaon.githubmobile"

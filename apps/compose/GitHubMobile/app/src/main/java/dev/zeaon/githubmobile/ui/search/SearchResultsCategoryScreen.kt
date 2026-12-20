@@ -187,7 +187,15 @@ private fun LazyResultsList(items: LazyPagingItems<SearchItem>) {
     LazyColumn(modifier = Modifier.fillMaxSize()) {
         items(
             count = items.itemCount,
-            key = items.itemKey { item -> item },
+            key = items.itemKey { item ->
+                when (item) {
+                    is SearchItem.Repository -> "repo:${item.summary.fullName}"
+                    is SearchItem.Code -> "code:${item.summary.repoFullName}:${item.summary.path}"
+                    is SearchItem.Issue -> "issue:${item.summary.repoFullName.orEmpty()}:${item.summary.number}"
+                    is SearchItem.Person -> "user:${item.summary.login}"
+                    is SearchItem.Organization -> "org:${item.summary.login}"
+                }
+            },
         ) { index ->
             val item = items[index]
             if (item != null) {
