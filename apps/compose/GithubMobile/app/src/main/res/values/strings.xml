@@ -28,6 +28,22 @@
     <string name="category_no_more_results">No more results</string>
     <string name="category_sort">Sort: %1$s</string>
 
+    <!-- App shell tabs -->
+    <string name="tab_home">Home</string>
+    <string name="tab_inbox">Inbox</string>
+    <string name="tab_explore">Explore</string>
+    <string name="tab_copilot">Copilot</string>
+
+    <!-- Home tab -->
+    <string name="home_title">Home</string>
+    <string name="home_search_action">Search</string>
+    <string name="home_placeholder">Home Page</string>
+
+    <!-- Placeholder tabs -->
+    <string name="inbox_placeholder">Inbox Page</string>
+    <string name="explore_placeholder">Explore Page</string>
+    <string name="copilot_placeholder">Copilot Page</string>
+
     <!-- Content descriptions -->
     <string name="a11y_avatar">Avatar</string>
     <string name="a11y_owner_avatar">Repository owner avatar</string>
