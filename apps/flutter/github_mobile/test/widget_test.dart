@@ -1,3 +1,4 @@
+import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:github_mobile/main.dart';
@@ -10,7 +11,7 @@ void main() {
     await tester.pumpAndSettle();
 
     // Home tab is the initial location.
-    expect(find.text('Home Page'), findsOneWidget);
+    expect(find.text('My Work'), findsOneWidget);
 
     // Switch to the Inbox tab.
     await tester.tap(find.text('Inbox'));
@@ -28,8 +29,13 @@ void main() {
     expect(find.text('Copilot Page'), findsOneWidget);
 
     // Switching back to Home keeps the tab branch alive (state preserved).
-    await tester.tap(find.text('Home'));
+    await tester.tap(
+      find.descendant(
+        of: find.byType(NavigationBar),
+        matching: find.text('Home'),
+      ),
+    );
     await tester.pumpAndSettle();
-    expect(find.text('Home Page'), findsOneWidget);
+    expect(find.text('My Work'), findsOneWidget);
   });
 }
