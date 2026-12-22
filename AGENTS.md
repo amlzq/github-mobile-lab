@@ -59,9 +59,10 @@ test(swiftui): cover empty search state
 ```
 
 Additional rules:
+- Use only the following scopes: `compose`, `flutter`, `react-native`, `swiftui`.
+- Scope is optional. Omit it when a change affects multiple platforms or is not platform-specific.
 - Use imperative, concise descriptions; do not end the subject with a period.
 - Keep the subject clear and preferably under 72 characters.
-- Use a scope when it helps identify the affected feature or platform.
 - Do not combine unrelated changes in one commit.
 - Breaking changes must use `!` after the type/scope or include a `BREAKING CHANGE:` footer.
 
@@ -125,5 +126,10 @@ For each task:
    - Which platforms or features were affected
    - What verification was run and its result
    - Any known limitations or follow-up work
+
+When a feature is completed:
+- Update the root `README.md` progress section to reflect the feature's completion.
+- Keep progress information consistent with the actual implementation status across platforms.
+- Do not mark a feature as completed on a platform until its implementation and relevant verification are complete.
 
 If requirements are ambiguous and the ambiguity could materially change the implementation, ask one focused clarification question. Otherwise, follow established project conventions and state any important assumption.

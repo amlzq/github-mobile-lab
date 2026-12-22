@@ -3,8 +3,11 @@ A cross-platform mobile engineering playground.
 Implementing the same GitHub features with:
 
 Flutter         █
+
 Jetpack Compose █
+
 SwiftUI         
+
 React Native    
 
 ## Features
