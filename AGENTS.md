@@ -66,13 +66,17 @@ Additional rules:
 - Do not combine unrelated changes in one commit.
 - Breaking changes must use `!` after the type/scope or include a `BREAKING CHANGE:` footer.
 
-## 4. Cross-Platform Consistency
+## 4. Cross-Platform Consistency and Design
 
 - Implement the same documented feature requirements across supported platforms unless a platform limitation makes this impossible.
 - Keep navigation outcomes, user-visible labels, loading behavior, empty states, error states, and interaction semantics aligned.
 - Respect native platform conventions where they improve usability, but do not change the underlying product behavior without documenting the difference.
 - If a platform-specific deviation is necessary, record the reason in the relevant implementation or feature documentation.
 - Avoid sharing abstractions across platforms merely to make the code look identical. Prefer idiomatic solutions for each framework.
+- Follow the design guidelines defined in [`docs/design/design-guidelines.md`](docs/design/design-guidelines.md).
+- Treat that document as the single source of truth for shared design conventions and visual resources.
+- Keep UI implementations consistent with the documented design guidelines across all supported platforms.
+- Do not duplicate detailed design rules in this file.
 
 ## 5. Architecture and Code Quality
 
@@ -128,8 +132,8 @@ For each task:
    - Any known limitations or follow-up work
 
 When a feature is completed:
-- Update the root `README.md` progress section to reflect the feature's completion.
-- Keep progress information consistent with the actual implementation status across platforms.
+- Update the feature status table in the root `README.md` (`Features` section) to reflect the feature's completion.
+- Keep the feature status table consistent with the actual implementation status across platforms.
 - Do not mark a feature as completed on a platform until its implementation and relevant verification are complete.
 
 If requirements are ambiguous and the ambiguity could materially change the implementation, ask one focused clarification question. Otherwise, follow established project conventions and state any important assumption.
