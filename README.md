@@ -1,44 +1,47 @@
-A cross-platform mobile engineering playground.
+# GitHub Mobile Lab
 
-Implementing the same GitHub features with:
+We recreate GitHub Mobile features in four frameworks to compare architecture,
+developer experience, and performance. Each implementation follows its framework’s
+conventions while keeping feature scope and user-visible behavior consistent.
 
-Flutter         █
+## Getting Started
 
-Jetpack Compose █
+Choose a project and run it from its directory.
 
-SwiftUI         
-
-React Native    
+| Framework | Project | How to run |
+| --- | --- | --- |
+| Flutter | [github_mobile](apps/flutter/github_mobile/) | Run `flutter pub get`, then `flutter run`. |
+| Jetpack Compose | [compose](apps/compose/) | Open the folder containing `settings.gradle.kts` in Android Studio and run `app`. |
+| SwiftUI | [GitHubMobile](apps/swiftui/GitHubMobile/) | Open `GitHubMobile.xcodeproj` in Xcode and press ⌘R. |
+| React Native | [GitHubMobile](apps/react-native/GitHubMobile/) | Run `npm ci`, then follow the [Android or iOS instructions](apps/react-native/GitHubMobile/README.md). |
 
 ## Features
 
-| Feature | Flutter | Compose | SwiftUI | RN |
-|---------|---------|---------|---------|----|
+⬜ Not started · 🚧 In progress · ✅ Completed
+
+| Feature | Flutter | Jetpack Compose | SwiftUI | React Native |
+| --- | --- | --- | --- | --- |
 | App Shell | 🚧 | 🚧 | ⬜ | ⬜ |
-| Home | 🚧 | ⬜ | ⬜ | ⬜ |
+| Home | 🚧 | 🚧 | ⬜ | ⬜ |
 | Search | 🚧 | 🚧 | ⬜ | ⬜ |
 | Repository Detail | ⬜ | ⬜ | ⬜ | ⬜ |
 | Code Browser | ⬜ | ⬜ | ⬜ | ⬜ |
-| Issue | ⬜ | ⬜ | ⬜ | ⬜ |
-| Pull Request | ⬜ | ⬜ | ⬜ | ⬜ |
+| Issues | ⬜ | ⬜ | ⬜ | ⬜ |
+| Pull Requests | ⬜ | ⬜ | ⬜ | ⬜ |
 | Diff Viewer | ⬜ | ⬜ | ⬜ | ⬜ |
 | User Profile | ⬜ | ⬜ | ⬜ | ⬜ |
-| Notification | ⬜ | ⬜ | ⬜ | ⬜ |
+| Notifications | ⬜ | ⬜ | ⬜ | ⬜ |
 | Authentication | ⬜ | ⬜ | ⬜ | ⬜ |
 
-- Each feature must go through the following steps:
-```
-Product
-   ↓
-Design
-   ↓
-Backend / API
-   ↓
-Implementation
-   ↓
-Benchmark
-```
+## Development Workflow
 
-## Principles
+Define the feature → Design the UI → Prepare APIs if needed → Implement → Test and verify → Benchmark
 
-The project explicitly avoids forcing all four frameworks into a single shared architecture. Instead, each implementation should follow the conventions and recommended practices of its own ecosystem (e.g., Flutter uses its officially recommended architecture, Compose uses ViewModel, etc.). What stays invariant is the product behavior and feature scope — this is what makes the cross-framework comparison meaningful.
+## Benchmarks
+
+We plan to compare startup time, frame times, and memory use by running the
+same user flows in release builds on the same device for each OS.
+
+## License
+
+[MIT](LICENSE)
