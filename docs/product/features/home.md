@@ -226,8 +226,9 @@ Top to bottom:
 
 #### Visual Characteristics
 
-- **Theme:** Dark only in the reference screenshots; light-theme
-  appearance is Unknown.
+- **Theme:** Both themes are required. The screenshots show only the
+  dark theme. Infer light-theme colors from other light-theme screens
+  following the [design guidelines](../../design/design-guidelines.md#light-and-dark-themes).
 - **Backgrounds:** Content background `#17181C`; bottom navigation bar
   shares the dark surface with a subtle top hairline (`#25262A`
   approx.); when scrolled content ends above the navigation bar, the
@@ -362,6 +363,8 @@ against the official app before implementation.
   headline, exact description, and `GET STARTED` button.
 - [ ] Dark-theme colors, typography hierarchy, spacing, dividers, and
   rounded shapes match the specification and reference screenshots.
+- [ ] Light-theme colors match equivalent elements and states on other
+  light-theme screens.
 - [ ] Scrolling keeps the app bar and bottom navigation fixed and moves
   content beneath them; uncovered area below short content is black.
 
@@ -399,7 +402,7 @@ against the official app before implementation.
 | My Work row destinations | Which exact screens each row opens and their behaviors. | Open |
 | Loading / error / offline | Appearance and behavior during initial load, refresh failure, and offline states. | Open |
 | Pull-to-refresh | Whether the content supports pull-to-refresh and its indicator style. | Open |
-| Light theme | Colors and appearance in light mode. | Open |
+| Light theme | Verify inferred colors against a Home screenshot in light mode when available. | Open |
 | Status bar / insets | Edge-to-edge behavior and status-bar icon tinting across platforms. | Open |
 | Scroll restoration | Whether returning from a destination restores the previous scroll offset. | Open |
 | Re-tap Home tab | Whether tapping the active Home tab scrolls content to top. | Open |
@@ -415,7 +418,7 @@ against the official app before implementation.
   template; they have not been verified hands-on.
 - **Unknown:** Initial/loading/error/refreshing states, populated
   Favorites/Shortcuts layouts, menus and flows beyond their entry points,
-  light theme, and gesture behavior are not evidenced by the available
+  exact light-theme colors, and gesture behavior are not evidenced by the available
   screenshots.
 - This specification is framework-independent and intentionally omits
   Flutter, Jetpack Compose, SwiftUI, and React Native implementation

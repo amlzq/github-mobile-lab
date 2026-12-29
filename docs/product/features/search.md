@@ -346,8 +346,9 @@ Top to bottom:
 
 #### Visual Characteristics
 
-- **Theme:** Light theme in all reference screenshots; dark-theme
-  appearance is Unknown.
+- **Theme:** Both themes are required. The screenshots show only the
+  light theme. Infer dark-theme colors from other dark-theme screens
+  following the [design guidelines](../../design/design-guidelines.md#light-and-dark-themes).
 - **Backgrounds:** App bar and result surfaces `#FFFFFF`; empty prompt and
   recent-list lower area `#EFF0F5`; dividers and hairlines light gray
   (`#EFF0F5` approx.); code snippet card gutter `#F6F7F8` approx.
@@ -504,6 +505,8 @@ and must be verified against the official app before implementation.
   Search states.
 - [ ] Light-theme colors, typography hierarchy, spacing, dividers, pills,
   and rounded shapes match the reference screenshots.
+- [ ] Dark-theme colors match equivalent elements and states on other
+  dark-theme screens.
 
 **Interaction**
 
@@ -528,7 +531,7 @@ and must be verified against the official app before implementation.
 
 | Item | Description | Status |
 | ---- | ----------- | ------ |
-| Dark theme | Colors and appearance in dark mode. | Open |
+| Dark theme | Verify inferred colors against a Search screenshot in dark mode when available. | Open |
 | Loading state | Appearance while a search is running (inline spinner, skeleton, overlay, or none). | Open |
 | Empty results | Copy, illustration/icon, and layout when a query returns no results. | Open |
 | Error state | Copy, retry affordance, and layout when search fails or is offline. | Open |
@@ -560,8 +563,8 @@ and must be verified against the official app before implementation.
   `See ... more` navigation, recent row tap, clear behavior, qualifier
   chips, keyboard back handling) are reasonable interpretations not
   verified hands-on.
-- **Unknown:** Loading, empty-results, error, refreshing, and dark-theme
-  appearance; history limits and persistence; query/scroll restoration;
+- **Unknown:** Loading, empty-results, error, refreshing, and exact dark-theme
+  colors; history limits and persistence; query/scroll restoration;
   section thresholds and ordering; pagination; and tab-switch behavior.
 - This specification is framework-independent and intentionally omits
   Flutter, Jetpack Compose, SwiftUI, and React Native implementation
